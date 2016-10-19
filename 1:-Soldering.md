@@ -1,8 +1,8 @@
 ## Getting started
 
-If you don't have soldering experience yet, start with soldering some test pieces. Reading the ["Soldering is Easy" comic](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)<sup>1</sup> is recommended!
+If you don't have soldering experience yet, start with soldering some test pieces. Reading the "Soldering is Easy" comic is recommended:
 
-<sup>1</sup> https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
+https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
 
 ## Parts
 
