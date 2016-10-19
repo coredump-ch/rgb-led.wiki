@@ -35,3 +35,9 @@ First, make sure that you have all the necessary parts:
 10. Connect the other end of the LED strip (8) to the piece you soldered on to the PCB. Make sure the colors match.
 11. Connect the power supply (10) to the DC jack (5).
 12. Turn on the board, everything should now be working! 🎉
+
+This is what the board should look like in the end (note that the LED strip connector is missing on these pictures):
+
+![Complete 1](https://github.com/coredump-ch/rgb-led/raw/master/v2/photo_v2.1_complete1.jpg)
+
+![Complete 2](https://github.com/coredump-ch/rgb-led/raw/master/v2/photo_v2.1_complete2.jpg)
